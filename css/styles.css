@@ -2,3 +2,57 @@
 
 @import url("reset.css");
 @import url("variables.css");
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Header */
+
+.header {
+    background-color: var(--color-primary);
+    padding: 24px 20px;
+    text-align: center;
+}
+
+.header__title {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.header__list {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.header__link {
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.header__link:hover,
+.header__link:focus-visible {
+    color: var(--color-accent);
+}
