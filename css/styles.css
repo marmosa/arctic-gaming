@@ -56,3 +56,37 @@ button {
 .header__link:focus-visible {
     color: var(--color-accent);
 }
+
+/* Hero section */
+
+.hero {
+    background-image: url("../assets/images/hero-northern-lights.png");
+    background-size: cover;
+    background-position: centter top;
+    background-repeat: no-repeat;
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 40px 20px;
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    text-align: center;
+    text-shadow: 0 2px 8px #000000;
+}
+
+/* Footer */
+
+.footer {
+    background-color: var(--color-background);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 0.875rem;
+}
+
+.footer__disclaimer {
+    margin-top: 8px;
+    opacity: 0.8;
+}
