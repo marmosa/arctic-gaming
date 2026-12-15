@@ -1,0 +1,12 @@
+:root {
+    /* Colours */
+    --color-background: #09011A;
+    --color-primary: #68349A;
+    --color-accent: #2BF3CB;
+    --color-surface: #211B30;
+    --color-text: #F5F5FA;
+
+    /* Typography */
+    --font-heading: "Orbitron", sans-serif;
+    --font-body: "Inter", sans-serif;
+}
