@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arctic Gaming | Products</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__title">Arctic Gaming</h1>
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li class="header__item">
+                    <a class="header__link" href="index.html">Home</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="products.html">Products</a>
+                </li>
+                <li class="header__item">
+                    <a class="header__link" href="cart.html">Shopping Cart</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="products">
+        <h2 class="products__title">Products</h2>
+        <div class="products__controls">
+            <label for="product-search">Search products</label>
+            <input class="products__search" type="search" id="product-search" placeholder="Search products...">
+            <label for="product-category">Category</label>
+            <select class="products__filter" id="product-category">
+                <option value="all">All categories</option>
+                <option value="consoles">Consoles</option>
+                <option value="computers">Computers</option>
+                <option value="accessories">Accessories</option>
+            </select>
+            <label for="product-sort">Sort by</label>
+            <select class="products__sort" id="product-sort">
+                <option value="default">Default</option>
+                <option value="price-asc">Price: Low to high</option>
+                <option value="price-desc">Price: High to low</option>
+                <option value="name-asc">Name: A-Z</option>
+                <option value="name-desc">Name: Z-A</option>
+            </select>
+        </div>
+        <div class="products__grid" id="products-grid"></div>
+    </main>
+    <footer class="footer">
+        <p class="footer__copyright">
+            &copy; 2026 Arctic Gaming
+        </p>
+        <p class="footer__disclaimer">
+            This website is a fictional gaming store created
+            as part of a web development exam.
+            No actual purchases can be made.
+        </p>
+    </footer>
+</body>
+
+</html>
