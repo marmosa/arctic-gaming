@@ -22,6 +22,9 @@ function renderProducts(productList) {
         button.classList.add("product-card__button");
         button.textContent = "Add to cart";
         button.type = "button";
+        button.addEventListener("click", () => {
+    addToCart(product);
+});
         card.append(image, name, price, button);
         productGrid.append(card);
     });
