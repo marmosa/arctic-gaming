@@ -4,14 +4,14 @@ const products = [
         name: "PlayStation 5",
         category: "consoles",
         price: 7499,
-        image: "assets/images/ps5.jpg" 
+        image: "assets/images/ps5.png" 
     },
     {
          id: 2,
         name: "Nintendo Switch",
         category: "consoles",
         price: 3499,
-        image: "assets/images/nintendoswitch.jpg"
+        image: "assets/images/nintendoswitch.png"
     },
 
     {
@@ -19,7 +19,7 @@ const products = [
         name: "Playstation 4",
         category: "consoles",
         price: 2499,
-        image: "assets/images/ps4.jpg"
+        image: "assets/images/ps4.png"
     },
 
     {
@@ -27,7 +27,7 @@ const products = [
         name: "Gaming PC",
         category: "computers",
         price: 14999,
-        image: "assets/images/gaming-pc.jpg"
+        image: "assets/images/gaming-pc.png"
     },
 
     {
@@ -35,7 +35,7 @@ const products = [
         name: "Gaming Keyboard",
         category: "accessories",
         price: 1299,
-        image: "assets/images/keyboard.jpg"
+        image: "assets/images/keyboard.png"
     },
 
     {
@@ -43,7 +43,7 @@ const products = [
         name: "Gaming Headset",
         category: "accessories",
         price: 999,
-        image: "assets/images/headset.jpg"
+        image: "assets/images/headset.png"
     },
 
     {
@@ -51,7 +51,7 @@ const products = [
         name: "PS5 Controller",
         category: "accessories",
         price: 899,
-        image: "assets/images/ps5-controller.jpg"
+        image: "assets/images/ps5-controller.png"
     },
 
     {
@@ -59,7 +59,7 @@ const products = [
         name: "PS4 Controller",
         category: "accessories",
         price: 599,
-        image: "assets/images/ps4-controller.jpg"
+        image: "assets/images/ps4-controller.png"
     }
 
 ];
