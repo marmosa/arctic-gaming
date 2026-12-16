@@ -56,4 +56,4 @@ This is why some of the commits and pushes are close together. I spent more time
 
 ## Disclaimer
 
-This website is a fictional gaming store created as part of a web development exam. No actual purchases can be made.
+This website is a fictional online gaming store created as a student project for educational purposes. It is not an official website and is not affiliated with any of the brands shown. No actual purchases can be made.
