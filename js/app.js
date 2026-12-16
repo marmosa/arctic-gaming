@@ -1,4 +1,7 @@
 const productGrid = document.getElementById("products-grid");
+const searchInput = document.getElementById("product-search");
+const categoryFilter = document.getElementById("product-category");
+const sortSelect = document.getElementById("product-sort");
 function renderProducts(productList) {
     productGrid.textContent = "";
 
@@ -23,4 +26,31 @@ function renderProducts(productList) {
         productGrid.append(card);
     });
 };
-renderProducts(products);
+function updateProducts() {
+    const searchTerm = searchInput.value.toLowerCase().trim();
+    const selectedCategory = categoryFilter.value;
+    const selectedSort = sortSelect.value;
+
+    let filteredProducts = [...products];
+    filteredProducts = filteredProducts.filter((product) =>
+    product.name.toLowerCase().includes(searchTerm)
+);
+if (selectedCategory !== "all") {
+    filteredProducts = filteredProducts.filter((product) =>
+        product.category === selectedCategory
+    );
+}
+if (selectedSort === "price-asc") {
+    filteredProducts.sort((a, b) => a.price - b.price);
+} else if (selectedSort === "price-desc") {
+    filteredProducts.sort((a, b) => b.price - a.price);
+} else if (selectedSort === "name-asc") {
+    filteredProducts.sort((a, b) => a.name.localeCompare(b.name));
+}
+renderProducts(filteredProducts);
+};
+searchInput.addEventListener("input", updateProducts);
+categoryFilter.addEventListener("change", updateProducts);
+sortSelect.addEventListener("change", updateProducts);
+
+updateProducts();
